@@ -52,4 +52,8 @@ New since that report:
 
 ## White-Hat Security
 
-Pending White-Hat Security pass.
+Source: White-Hat Security pass, Dec 6, 2026 (read-only).
+
+Public. One commit and a one-line README. gitleaks found nothing.
+
+No security findings in this pass.
